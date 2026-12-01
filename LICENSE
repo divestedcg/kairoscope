@@ -1,10 +1,9 @@
-Copyright (c) 2025 Divested Computing Group
+Copyright (c) 2025-2026 Divested Computing Group
 
 Below are the license mappings for all of the files found in this repository.
 All attempts have been made to ensure accuracy of the corresponding license files.
 If you've found an issue please file an issue or pull request.
 
-assets/css/mini-*.min.css - MIT - v3.0.1 - https://github.com/Chalarangelo/mini.css
 images/favicon.svg - Public Domain - https://www.svgrepo.com/svg/535678/target
 stubs/screener_*.html - All tests are the sole ownership of their respective authors noted in each file.
 [EVERYTHING ELSE] - AGPL-3.0-or-later

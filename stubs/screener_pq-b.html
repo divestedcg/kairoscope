@@ -1,5 +1,5 @@
-				<div class="card fluid" id="pq-b" data-pagefind-ignore="all">
-					<h2 class="h2o">Prodromal Questionnaire Brief (PQ-B)</h2>
+				<div class="card" id="pq-b">
+					<h2>Prodromal Questionnaire Brief (PQ-B)</h2>
 					<ul>
 						<!--<li>Summary: TODO</li>-->
 						<li>Author: Loewy, R. L., Pearson, R., Vinogradov, S., Bearden, C. E., & Cannon, T. D. (2011)</li>
@@ -7,7 +7,7 @@
 						<li>Sources: <a href="https://loewylab.ucsf.edu/prodromal-questionnaire-pq" target="_blank" rel="nofollow noopener noreferrer">overview</a>, <a href="https://loewylab.ucsf.edu/sites/g/files/tkssra7031/f/wysiwyg/PQ-B%20English.docx" target="_blank" rel="nofollow noopener noreferrer">test</a>, <a href="https://easacommunity.org/wp-content/uploads/2023/09/PQ-B_InstructionsforOutreach.pdf" target="_blank" rel="nofollow noopener noreferrer">instructions</a></li>
 					</ul>
 					<div class="section">
-						<h3 class="h3o" id="questions">Questions<a href="#questions">¶</a></h3>
+						<h3 id="questions">Questions<a href="#questions" class="anchor">¶</a></h3>
 						<noscript><h1 style="color: #f44336; background-color: #212121;">WARNING: JAVASCRIPT IS REQUIRED!</h1></noscript>
 						<p>Please indicate whether you have had the following thoughts, feelings and experiences in the past month by checking “yes” or “no” for each item. Do not include experiences that occur only while under the influence of alcohol, drugs or medications that were not prescribed to you. If you answer “YES” to an item, also rate how much you agree with the following statement: "When this happens, I feel frightened, concerned, or it causes problems for me".</p>
 						<form id="questions_real">
@@ -221,14 +221,14 @@
 							</p>
 							<hr>
 
-							<input class="primary" type="submit" formmethod="dialog" value="Score">
+							<input class="button large" type="submit" formmethod="dialog" value="Score">
 						</form>
 					</div>
 					<div class="section">
-						<h3 class="h3o" id="results">Results<a href="#results">¶</a></h3>
+						<h3 id="results">Results<a href="#results" class="anchor">¶</a></h3>
 						<p id="results_real">Please complete the above questions and click the `Score` button to process results.</p>
 						<p id="results_real_simple" hidden></p>
-						<p id="results_copy" hidden>Copy to clipboard: <button class="secondary" onclick="copyResultToClipboardSimple()">one-liner</button><button class="tertiary" onclick="copyResultToClipboardPretty()">pretty-printed</button></p>
+						<p id="results_copy" hidden>Copy to clipboard: <button onclick="copyResultToClipboardSimple()">one-liner</button><button onclick="copyResultToClipboardPretty()">pretty-printed</button></p>
 						<hr>
 						<p id="results_possible">The possible severities are: none (0+), further assessment recommended (6+).<br>The max possible score is 105. A higher score means a greater likelihood.</p>
 					</div>

@@ -1,5 +1,5 @@
-				<div class="card fluid" id="voci" data-pagefind-ignore="all">
-					<h2 class="h2o">Vancouver Obsessional Compulsive Inventory (VOCI)</h2>
+				<div class="card" id="voci">
+					<h2>Vancouver Obsessional Compulsive Inventory (VOCI)</h2>
 					<ul>
 						<!--<li>Summary: TODO</li>-->
 						<li>Author: Thordarson, D.S., Radomsky, A.S., Rachman, S., Shafran, R., Sawchuk, C.N., Hakstian, A.R. (2004).</li>
@@ -7,7 +7,7 @@
 						<li>Sources: <a href="https://novopsych.com/assessments/diagnosis/vancouver-obsessional-compulsive-inventory-voci/" target="_blank" rel="nofollow noopener noreferrer">overview</a></li>
 					</ul>
 					<div class="section">
-						<h3 class="h3o" id="questions">Questions<a href="#questions">¶</a></h3>
+						<h3 id="questions">Questions<a href="#questions" class="anchor">¶</a></h3>
 						<noscript><h1 style="color: #f44336; background-color: #212121;">WARNING: JAVASCRIPT IS REQUIRED!</h1></noscript>
 						<p>Below are statements that may or may not apply to you. How much is each of the following statements true of you?</p>
 						<form id="questions_real">
@@ -506,14 +506,14 @@
 							</p>
 							<hr>
 
-							<input class="primary" type="submit" formmethod="dialog" value="Score">
+							<input class="button large" type="submit" formmethod="dialog" value="Score">
 						</form>
 					</div>
 					<div class="section">
-						<h3 class="h3o" id="results">Results<a href="#results">¶</a></h3>
+						<h3 id="results">Results<a href="#results" class="anchor">¶</a></h3>
 						<p id="results_real">Please complete the above questions and click the `Score` button to process results.</p>
 						<p id="results_real_simple" hidden></p>
-						<p id="results_copy" hidden>Copy to clipboard: <button class="secondary" onclick="copyResultToClipboardSimple()">one-liner</button><button class="tertiary" onclick="copyResultToClipboardPretty()">pretty-printed</button></p>
+						<p id="results_copy" hidden>Copy to clipboard: <button onclick="copyResultToClipboardSimple()">one-liner</button><button onclick="copyResultToClipboardPretty()">pretty-printed</button></p>
 						<hr>
 						<p id="results_possible">The possible severities are: TODO.<br>The max possible score is 220. A higher score means a greater likelihood.</p>
 					</div>

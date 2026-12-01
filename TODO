@@ -6,3 +6,4 @@
 - ESQ-R: calculate the score
 - VOCI: calculate the severity
 - MID-60: calculate the subscales
+- Remove two tab indents from stubs/*.html

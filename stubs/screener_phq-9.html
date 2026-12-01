@@ -1,5 +1,5 @@
-				<div class="card fluid" id="phq-9" data-pagefind-ignore="all">
-					<h2 class="h2o">Patient Health Questionnaire-9 (PHQ-9)</h2>
+				<div class="card" id="phq-9">
+					<h2>Patient Health Questionnaire-9 (PHQ-9)</h2>
 					<ul>
 						<li>Summary from <a href="https://en.wikipedia.org/wiki/PHQ-9" target="_blank" rel="nofollow noopener noreferrer">Wikipedia</a>: The nine-item Patient Health Questionnaire (PHQ-9) is a depressive symptom scale and diagnostic tool introduced in 2001 to screen adult patients in primary care settings. The instrument assesses for the presence and severity of depressive symptoms and a possible depressive disorder.</li>
 						<li>Author: Drs. Robert L. Spitzer, Janet B.W. Williams, Kurt Kroenke, and colleagues</li>
@@ -7,7 +7,7 @@
 						<li>Sources: <a href="https://www.phqscreeners.com/" target="_blank" rel="nofollow noopener noreferrer">overview</a>, <a href="https://www.phqscreeners.com/images/sites/g/files/g10060481/f/201412/PHQ-9_English.pdf" target="_blank" rel="nofollow noopener noreferrer">test</a>, <a href="https://www.phqscreeners.com/images/sites/g/files/g10016261/f/201412/instructions.pdf" target="_blank" rel="nofollow noopener noreferrer">instructions</a></li>
 					</ul>
 					<div class="section">
-						<h3 class="h3o" id="questions">Questions<a href="#questions">¶</a></h3>
+						<h3 id="questions">Questions<a href="#questions" class="anchor">¶</a></h3>
 						<noscript><h1 style="color: #f44336; background-color: #212121;">WARNING: JAVASCRIPT IS REQUIRED!</h1></noscript>
 						<p>Over the last 2 weeks, how often have you been bothered by any of the following problems?</p>
 						<form id="questions_real">
@@ -83,14 +83,14 @@
 							</p>
 							<hr>
 
-							<input class="primary" type="submit" formmethod="dialog" value="Score">
+							<input class="button large" type="submit" formmethod="dialog" value="Score">
 						</form>
 					</div>
 					<div class="section">
-						<h3 class="h3o" id="results">Results<a href="#results">¶</a></h3>
+						<h3 id="results">Results<a href="#results" class="anchor">¶</a></h3>
 						<p id="results_real">Please complete the above questions and click the `Score` button to process results.</p>
 						<p id="results_real_simple" hidden></p>
-						<p id="results_copy" hidden>Copy to clipboard: <button class="secondary" onclick="copyResultToClipboardSimple()">one-liner</button><button class="tertiary" onclick="copyResultToClipboardPretty()">pretty-printed</button></p>
+						<p id="results_copy" hidden>Copy to clipboard: <button onclick="copyResultToClipboardSimple()">one-liner</button><button onclick="copyResultToClipboardPretty()">pretty-printed</button></p>
 						<hr>
 						<p id="results_possible">The possible severities are: none (0+), mild (5+), moderate (10+), moderately severe (15+), severe (20+).<br>The max possible score is 27. A higher score means a greater likelihood.</p>
 					</div>

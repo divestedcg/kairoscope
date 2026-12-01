@@ -1,5 +1,5 @@
-				<div class="card fluid" id="acos-self" data-pagefind-ignore="all">
-					<h2 class="h2o">ADHD Clinical Outcome Scale (ACOS-Self)</h2>
+				<div class="card" id="acos-self">
+					<h2>ADHD Clinical Outcome Scale (ACOS-Self)</h2>
 					<ul>
 						<!--<li>Summary: TODO</li>-->
 						<li>Author: Adamis, D., Singh, J., Coada, I., Wrigley, M., Gavin, B., & McNicholas, F. (2024).</li>
@@ -7,7 +7,7 @@
 						<li>Sources: <a href="https://novopsych.com/assessments/outcome-monitoring/adhd-clinical-outcome-scale-acos-self-report-version/" target="_blank" rel="nofollow noopener noreferrer">overview</a></li>
 					</ul>
 					<div class="section">
-						<h3 class="h3o" id="questions">Questions<a href="#questions">¶</a></h3>
+						<h3 id="questions">Questions<a href="#questions" class="anchor">¶</a></h3>
 						<noscript><h1 style="color: #f44336; background-color: #212121;">WARNING: JAVASCRIPT IS REQUIRED!</h1></noscript>
 						<p>During the past 2 weeks, how troubled have you been by</p>
 						<form id="questions_real">
@@ -161,14 +161,14 @@
 							</p>
 							<hr>
 
-							<input class="primary" type="submit" formmethod="dialog" value="Score">
+							<input class="button large" type="submit" formmethod="dialog" value="Score">
 						</form>
 					</div>
 					<div class="section">
-						<h3 class="h3o" id="results">Results<a href="#results">¶</a></h3>
+						<h3 id="results">Results<a href="#results" class="anchor">¶</a></h3>
 						<p id="results_real">Please complete the above questions and click the `Score` button to process results.</p>
 						<p id="results_real_simple" hidden></p>
-						<p id="results_copy" hidden>Copy to clipboard: <button class="secondary" onclick="copyResultToClipboardSimple()">one-liner</button><button class="tertiary" onclick="copyResultToClipboardPretty()">pretty-printed</button></p>
+						<p id="results_copy" hidden>Copy to clipboard: <button onclick="copyResultToClipboardSimple()">one-liner</button><button onclick="copyResultToClipboardPretty()">pretty-printed</button></p>
 						<hr>
 						<p id="results_possible">The possible severities are: no problem (0+), minor (8+/0.5+), mild (23+/1.5+), moderately severe (38+/2.5+), severe (53+/3.5+), very severe (68+/4.5+).<br>The max possible score is 75. A higher score means a greater likelihood.</p>
 					</div>

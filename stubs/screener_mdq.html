@@ -1,5 +1,5 @@
-				<div class="card fluid" id="mdq" data-pagefind-ignore="all">
-					<h2 class="h2o">Mood Disorder Questionnaire (MDQ)</h2>
+				<div class="card" id="mdq">
+					<h2>Mood Disorder Questionnaire (MDQ)</h2>
 					<ul>
 						<li>Summary from <a href="https://en.wikipedia.org/wiki/Mood_Disorder_Questionnaire" target="_blank" rel="nofollow noopener noreferrer">Wikipedia</a>: The Mood Disorder Questionnaire (MDQ) is a self-report questionnaire designed to help detect bipolar disorder. It focuses on symptoms of hypomania and mania, which are the mood states that separate bipolar disorders from other types of depression and mood disorder.</li>
 						<li>Author: Hirschfeld, R. M., Williams, J. B., Spitzer, R. L., Calabrese, J. R., Flynn, L., Keck, P. E., Jr, Lewis, L., McElroy, S. L., Post, R. M., Rapport, D. J., Russell, J. M., Sachs, G. S., & Zajecka, J. (2000).</li>
@@ -7,7 +7,7 @@
 						<li>Sources: <a href="https://novopsych.com/assessments/diagnosis/mood-disorder-questionnaire-mdq/" target="_blank" rel="nofollow noopener noreferrer">overview</a></li>
 					</ul>
 					<div class="section">
-						<h3 class="h3o" id="questions">Questions<a href="#questions">¶</a></h3>
+						<h3 id="questions">Questions<a href="#questions" class="anchor">¶</a></h3>
 						<noscript><h1 style="color: #f44336; background-color: #212121;">WARNING: JAVASCRIPT IS REQUIRED!</h1></noscript>
 						<p>Has there ever been a period of time when you were not your usual self and...</p>
 						<form id="questions_real">
@@ -103,14 +103,14 @@
 							</p>
 							<hr>
 
-							<input class="primary" type="submit" formmethod="dialog" value="Score">
+							<input class="button large" type="submit" formmethod="dialog" value="Score">
 						</form>
 					</div>
 					<div class="section">
-						<h3 class="h3o" id="results">Results<a href="#results">¶</a></h3>
+						<h3 id="results">Results<a href="#results" class="anchor">¶</a></h3>
 						<p id="results_real">Please complete the above questions and click the `Score` button to process results.</p>
 						<p id="results_real_simple" hidden></p>
-						<p id="results_copy" hidden>Copy to clipboard: <button class="secondary" onclick="copyResultToClipboardSimple()">one-liner</button><button class="tertiary" onclick="copyResultToClipboardPretty()">pretty-printed</button></p>
+						<p id="results_copy" hidden>Copy to clipboard: <button onclick="copyResultToClipboardSimple()">one-liner</button><button onclick="copyResultToClipboardPretty()">pretty-printed</button></p>
 						<hr>
 						<p id="results_possible">The possible severities are: none, threshold met.<br>The max possible score is 13. A higher score means a greater likelihood.</p>
 					</div>

@@ -1,0 +1,152 @@
+/*
+Copyright (c) 2026 Divested Computing Group
+License: AGPL-3.0-or-later
+*/
+
+:root {
+	color-scheme: light dark;
+	font-family: "Fira Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", "Roboto", "Oxygen", "Ubuntu", "Cantarell", "Droid Sans", "Helvetica Neue", Helvetica, sans-serif;
+	line-height: 1.5;
+	accent-color: var(--accent-color);
+	/* Credit (CC BY-SA-4.0): https://stackoverflow.com/a/76779230 */
+	--accent-color-dark: color-mix(in srgb, var(--accent-color), black 20%);
+	--accent-color-light: color-mix(in srgb, var(--accent-color), white 20%);
+}
+
+header {
+	border-bottom: 2px solid;
+	font-weight: bold;
+	font-size: 1.5em;
+	text-align: center;
+}
+
+body {
+	max-width: 60rem;
+	margin: 0 auto;
+}
+
+.centero {
+	display: block !important;
+	margin-left: auto !important;
+	margin-right: auto !important;
+	text-align: center;
+}
+
+.card, .section {
+	padding: 0.5rem;
+	margin: 0.5rem;
+	overflow: auto;
+}
+
+.card {
+	border: 2px dashed;
+}
+
+.section {
+	border: 2px dotted;
+}
+
+a {
+	text-decoration: underline;
+	color: light-dark(var(--accent-color-dark), var(--accent-color-light));
+}
+
+a:hover {
+	text-decoration: none;
+}
+
+.anchor {
+	opacity: 0.2;
+}
+
+.anchor:hover {
+	opacity: 1;
+}
+
+button, .button, details > summary {
+	background: light-dark(var(--accent-color-dark), var(--accent-color-light));
+	color: #FFF;
+	display: inline-block;
+	border: 2px solid;
+	padding: 0.5rem;
+	text-decoration: none;
+	margin: 0.25rem;
+	font-weight: bold;
+}
+
+button.large, .button.large, details > summary.large {
+	padding: 0.75rem;
+}
+
+button:hover, .button:hover, details > summary:hover {
+	border: 2px dashed;
+}
+
+input:required:invalid {
+	box-shadow: 0 0 0 2px red;
+}
+
+h1 small, h2 small, h3 small, h4 small, h5 small, h6 small {
+	color: initial;
+	display: block;
+	margin-top: -0.25rem;
+	font-weight: normal;
+}
+
+small {
+	font-size: 0.75em;
+}
+
+footer {
+	border-top: 2px solid;
+	text-align: center;
+}
+
+code, pre {
+	font-family: monospace;
+}
+
+pre {
+	overflow: auto;
+	padding: 0.5rem;
+	border: 0.125rem solid light-dark(var(--accent-color-dark), var(--accent-color-light));
+	border-left: 0.25rem solid light-dark(var(--accent-color-dark), var(--accent-color-light));
+}
+
+blockquote {
+	font-style: italic;
+	padding: 0.5rem;
+	border: 0.125rem solid gold;
+	border-left: 0.25rem solid gold;
+}
+
+blockquote[cite]:after {
+	font-style: normal;
+	font-weight: bold;
+	content: "\a—  " attr(cite);
+}
+
+img {
+	height: auto;
+	display: block;
+}
+
+img, textarea, input[type="text"] {
+	max-width: 95%;
+}
+
+select, input[type="text"] {
+	padding: 0.5rem;
+}
+
+input[type="checkbox"], input[type="radio"] {
+	transform: scale(1.5);
+}
+
+table {
+	width: 100%;
+}
+
+table, th, td {
+	border: 1px solid;
+}

@@ -1,5 +1,5 @@
-				<div class="card fluid" id="bsl-23" data-pagefind-ignore="all">
-					<h2 class="h2o">Borderline Symptom List (BSL-23)</h2>
+				<div class="card" id="bsl-23">
+					<h2>Borderline Symptom List (BSL-23)</h2>
 					<ul>
 						<!--<li>Summary: TODO</li>-->
 						<li>Author: Bohus, M., Kleindienst, N., Limberger, M. F., Stieglitz, R.-D., Domsalla, M., Chapman, A. L., Steil, R., Philipsen, A., & Wolf, M. (2009).</li>
@@ -7,7 +7,7 @@
 						<li>Sources: <a href="https://novopsych.com/assessments/diagnosis/borderline-symptom-list-bsl-23/" target="_blank" rel="nofollow noopener noreferrer">overview</a></li>
 					</ul>
 					<div class="section">
-						<h3 class="h3o" id="questions">Questions<a href="#questions">¶</a></h3>
+						<h3 id="questions">Questions<a href="#questions" class="anchor">¶</a></h3>
 						<noscript><h1 style="color: #f44336; background-color: #212121;">WARNING: JAVASCRIPT IS REQUIRED!</h1></noscript>
 						<p>Please follow these instructions when answering the questionnaire: In the following table you will find a set of difficulties and problems which possibly describe you. Please work through the questionnaire and decide how much you suffered from each problem in the course of the last week. In case you have no feelings at all at the present moment, please answer according to how you think you might have felt. All questions refer to the last week. If you felt different ways at different times in the week, give a rating for how things were for you on average.</p>
 						<form id="questions_real">
@@ -218,14 +218,14 @@
 							</p>
 							<hr>
 
-							<input class="primary" type="submit" formmethod="dialog" value="Score">
+							<input class="button large" type="submit" formmethod="dialog" value="Score">
 						</form>
 					</div>
 					<div class="section">
-						<h3 class="h3o" id="results">Results<a href="#results">¶</a></h3>
+						<h3 id="results">Results<a href="#results" class="anchor">¶</a></h3>
 						<p id="results_real">Please complete the above questions and click the `Score` button to process results.</p>
 						<p id="results_real_simple" hidden></p>
-						<p id="results_copy" hidden>Copy to clipboard: <button class="secondary" onclick="copyResultToClipboardSimple()">one-liner</button><button class="tertiary" onclick="copyResultToClipboardPretty()">pretty-printed</button></p>
+						<p id="results_copy" hidden>Copy to clipboard: <button onclick="copyResultToClipboardSimple()">one-liner</button><button onclick="copyResultToClipboardPretty()">pretty-printed</button></p>
 						<hr>
 						<p id="results_possible">The possible severities are: none/low (0+), mild (0.3+), moderate (1.1+), high (1.9+), very high (2.7+), extremely high (3.5+).<br>The max possible score is 4. A higher score means a greater likelihood.</p>
 					</div>

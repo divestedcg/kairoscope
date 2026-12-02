@@ -75,11 +75,11 @@ button, .button, details > summary {
 }
 
 details > summary:after {
-	content: "\a⮞"
+	content: "\a→"
 }
 
 details:open > summary:after {
-	content: "\a⮟"
+	content: "\a↓"
 }
 
 button.large, .button.large, details > summary.large {

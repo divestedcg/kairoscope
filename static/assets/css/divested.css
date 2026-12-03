@@ -11,6 +11,8 @@ License: AGPL-3.0-or-later
 	--accent-color-dark: hsl(from var(--accent-color) h s calc(l * 0.8));
 	--accent-color-light: hsl(from var(--accent-color) h s calc(l * 1.2));
 	--accent-color-adj: light-dark(var(--accent-color-dark), var(--accent-color-light));
+	--invert-bg: light-dark(#000, #FFF);
+	--invert-fg: light-dark(#FFF, #000);
 }
 
 header {
@@ -48,24 +50,42 @@ body {
 
 a {
 	text-decoration: underline;
-	color: var(--accent-color-adj);
+	color: var(--invert-bg);
 }
 
 a:hover {
 	text-decoration: none;
 }
 
-.anchor {
-	opacity: 0.2;
+header > a {
+	color: var(--accent-color);
+	text-decoration: none;
 }
 
-.anchor:hover {
-	opacity: 1;
+header > a:hover {
+	text-decoration: underline;
+}
+
+a[target="_blank"]::after {
+	content: "↗"
+}
+
+h1 > a, h2 > a, h3 > a, h4 > a, h5 > a, h6 > a {
+	text-decoration: none;
+}
+
+h1 > a:hover, h2 > a:hover, h3 > a:hover, h4 > a:hover, h5 > a:hover, h6 > a:hover {
+	text-decoration: underline;
+}
+
+::selection {
+	background: var(--invert-bg);
+	color: var(--invert-fg);
 }
 
 button, .button, details > summary {
-	background: var(--accent-color-adj);
-	color: #FFF;
+	background: Canvas;
+	color: CanvasText;
 	display: inline-block;
 	border: 2px solid var(--accent-color);
 	padding: 0.5rem;
@@ -74,12 +94,22 @@ button, .button, details > summary {
 	font-weight: bold;
 }
 
+.primary {
+	background: var(--accent-color-adj);
+	color: #FFF;
+}
+
+.invert {
+	background: var(--invert-bg);
+	color: var(--invert-fg);
+}
+
 details > summary:after {
-	content: "\a→"
+	content: "→"
 }
 
 details:open > summary:after {
-	content: "\a↓"
+	content: "↓"
 }
 
 button.large, .button.large, details > summary.large {
@@ -87,7 +117,11 @@ button.large, .button.large, details > summary.large {
 }
 
 button:hover, .button:hover, details > summary:hover {
-	border: 2px dashed;
+	border: 2px dashed var(--accent-color);
+}
+
+button.primary:hover, .button.primary:hover, details > summary.primary:hover {
+	border: 2px dashed var(--invert-bg);
 }
 
 input:required:invalid {
@@ -131,7 +165,7 @@ blockquote {
 blockquote[cite]:after {
 	font-style: normal;
 	font-weight: bold;
-	content: "\aSource: " attr(cite);
+	content: "Source: " attr(cite);
 }
 
 img {

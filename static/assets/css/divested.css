@@ -67,7 +67,7 @@ header > a:hover {
 }
 
 a[target="_blank"]::after {
-	content: "↗"
+	content: "↗";
 }
 
 h1 > a, h2 > a, h3 > a, h4 > a, h5 > a, h6 > a {
@@ -105,11 +105,11 @@ button, .button, details > summary {
 }
 
 details > summary:after {
-	content: "→"
+	content: "→";
 }
 
 details:open > summary:after {
-	content: "↓"
+	content: "↓";
 }
 
 button.large, .button.large, details > summary.large {

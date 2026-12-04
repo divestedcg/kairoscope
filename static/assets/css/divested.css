@@ -34,7 +34,7 @@ body {
 	text-align: center;
 }
 
-.card, .section {
+.card, .section, .subsection {
 	padding: 0.5rem;
 	margin: 0.5rem;
 	overflow: auto;
@@ -46,6 +46,10 @@ body {
 
 .section {
 	border: 2px dotted;
+}
+
+.subsection {
+	border: 1px dotted;
 }
 
 a {
